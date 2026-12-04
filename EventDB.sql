@@ -1,0 +1,10 @@
+CREATE DATABASE EventDB;
+USE EventDB;
+
+CREATE TABLE EventMember (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(50) NOT NULL,
+    dept VARCHAR(50),
+    event_name VARCHAR(50) NOT NULL,
+    status VARCHAR(20)
+);
